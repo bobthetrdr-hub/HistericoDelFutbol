@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Autorización completada · El Histérico del Fútbol</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1>Autorización <span>completada</span></h1>
+<p>Copia la dirección completa de esta página (barra de direcciones) y pégasela a Claude en el hilo del proyecto. El código caduca en pocos minutos.</p>
+<p id="estado"></p>
+<script>const p=new URLSearchParams(location.search);document.getElementById('estado').textContent=p.get('code')?'Código recibido.':(p.get('error')?'Error: '+p.get('error'):'');</script>
+</main></body></html>
